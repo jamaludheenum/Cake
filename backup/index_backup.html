@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-light">
+    <div class="whole">
+        <!-- navbar -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+
+    <!--logo-->
+    <a class="navbar-brand" href="#"> <img src="images/logo.png" alt="logo" class="clogo">  </a>
+   <!--cart icon-->
+    <div class="forCartIcon ms-auto">
+  <i class="fa-solid fa-cart-shopping"></i><span class="badge">0</span>
+
+</div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse NavbarGapFromLogo" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link H " aria-current="page" href="#">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link H" href="#">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link H" href="#">SERVICES</a>
+        </li>
+         <li class="nav-item ">
+          <a class="nav-link H" href="#">CONTACT</a>
+        </li>
+        
+      </ul>
+      <form class="d-flex SearchField" role="search">
+      <input class="form-control me-2" id="searchInput" type="search" placeholder="Search cake" aria-label="Search"/>
+      <button class="btn btn-outline-success SB" type="button" id="searchBtn">Search</button>
+    </form>
+    </div>
+
+   
+  </div>
+</nav>
+    </div>
+  </div>
+</nav>
+<!--Hero section-->
+        
+<div class="heroSection ">
+    <div class="contentOnHero">
+        <h2>BAKED WITH LOVE, </h2>
+        <H2>DELIVERED WITH CARE</H2><br>
+        <p>Discover Delicious Cake For Every Celebration</p>
+        <button type="button" class="btn btn-danger shopnow">Order Now</button>
+    </div>
+    <div class="rightCake"><img src="Hero section right side cake/blue berry1.png" alt=""></div>
+</div>
+<br>
+<br>
+<!--Product section-->
+<div class="whole-ProductSection container  forHR">
+<div class="titleOfPS">
+  <h1>Our Delicious Collection</h1>
+  <h5 class="subH">Handcrafted with premium ingredients and lots of love</h5>
+</div><br><br>
+<div class="productsList container bg-light row g-4" id="cakeContainer">
+  <!-- <div class="col-lg-4 whole-cake">
+    <div class="cakeImg"><img src="./cake images/img1.jpg" alt="" class="rounded float-start"></div>
+    <div class="contentOfCake">
+      <h5>Vanilla Wedding Elegance</h5>
+      <p>three-tier masterpiece with delicate floral decorations and rose gold acceents</p>
+    </div>
+    <div class="priceCart">
+      <h4 class="price">$450</h4>
+      <button class="btn btn-danger cb">Add to cart</button>
+    </div>
+  </div>
+  <div class="col-lg-4"></div>
+  <div class="col-lg-4"></div> -->
+  
+</div>
+
+</div>
+
+<!--cart section-->
+
+<div class="cartTab ">
+  <h1>Cart Items</h1>
+  <div class="cartList">
+     
+  
+  </div>
+        
+     
+  <div class="btns">
+    <button class="close">CLOSE</button>
+    <button class="total">TOTAL  <small>$</small><span id="totalamt">0</span></button>
+  </div>
+</div>
+<br><br>
+<!--About section-->
+<div class="container forHR" id="About-section">
+<div class="abouthead">
+  <h1>About Us</h1>
+  <h5 class="subH">Crafting sweet memories since 2010</h5>
+</div><br><br>
+<div class="row">
+  <div class="col-lg-6 ourStory">
+    <h2 class="text-center">Our Story</h2>
+    <p>We started with a simple dream: to bring joy to every celebration with our handcrafted cakes. Each cake is baked with
+      love, using only the finest ingredients and traditional recipes passed down through generations.</p>
+    <p>Our passion for baking and commitment to quality has made us a favorite choice for celebrations across the city. From birthdays to weddings, we're here to make your special moments sweeter.</p>
+    </div>
+  <div class="col-lg-6 exp">
+    <div class="about-experience b1"><div>10 +</div> Years Experience</div>
+    <div class="about-experience b1"><div>5000 +</div> Happy Customers</div>
+    <div class="about-experience b2"><div>50 +</div> Cake Varieties</div>
+    <div class="about-experience b2"><div>100 %</div> Fresh & Natural</div>
+  </div>
+</div>
+</div>
+
+<!--our services-->
+<div class="container foHR">
+   <div class="col-lg-12 col-sm-12 serviceT mt-5">
+      <h1>Our Services</h1>
+      <h5 class="subH">Everything you need to make your celebration perfect</h5>
+    </div>
+  <div class="row Services-row">
+          <div class="col-lg-3 col-md-6 col-sm-12 contentOfS mt-4">
+            <div class="Scc">
+              <div class="SLogo"><i class="fa-solid fa-cake-candles"></i></div>
+              <h5 class="ppp">Custom Cakes</h5>
+              <p class="subH ppp">Design your dream cake with our expert bakers. Any flavor, any design, any occasion.</p>
+            </div>
+          </div>
+  
+                  <div class="col-lg-3 col-md-6 col-sm-12 contentOfS mt-4">
+            <div class="Scc">
+              <div class="SLogo"><i class="fa-solid fa-heart"></i></div>
+              <h5 class="ppp">Custom Cakes</h5>
+              <p class="subH ppp">Design your dream cake with our expert bakers. Any flavor, any design, any occasion.</p>
+            </div>
+          </div>
+                  <div class="col-lg-3 col-md-6 col-sm-12 contentOfS mt-4">
+            <div class="Scc">
+              <div class="SLogo"><i class="fa-solid fa-truck"></i></div>
+              <h5 class="ppp">Custom Cakes</h5>
+              <p class="subH ppp">Design your dream cake with our expert bakers. Any flavor, any design, any occasion.</p>
+            </div>
+          </div>
+                  <div class="col-lg-3 col-md-6 col-sm-12 contentOfS mt-4">
+            <div class="Scc">
+              <div class="SLogo"><i class="fa-solid fa-star"></i></div>
+              <h5 class="ppp">Custom Cakes</h5>
+              <p class="subH ppp">Design your dream cake with our expert bakers. Any flavor, any design, any occasion.</p>
+            </div>
+          </div>
+          
+  
+    
+  </div>
+</div>
+
+<!--order your custom-->
+
+<div class="container formcnt">
+  <div class="customH">
+    <h1>Order Your Custom Cake</h1>
+    <h5 class="subH">Create your dream cake with our custom order form. We'll bring your vision to life!</h5>
+  </div>
+ <form >
+    <div class="customForm">
+      <div class="row">
+        <div class="fullname col-lg-6 col-md-12">
+            <label for="name">Full Name *</label><br>
+            <input type="text" id="name" placeholder="John Doe">
+        </div>
+        <div class="fullname col-lg-6 col-md-12">
+            <label for="PH">Phone Number *</label><br>
+            <input type="number" id="name" placeholder="+9184-946565">
+        </div>
+  
+      </div>
+  
+      <div class="row">
+    <div class="col-lg-12 em">
+            <label for="email">Email Address *</label><br>
+            <input type="email" placeholder="john@example.com">
+    </div>
+      </div>
+  
+      
+      <div class="row">
+        <div class="fullname col-lg-6 col-md-12">
+            <label for="name">Cake Flavor *</label><br>
+            <input type="text" id="name" placeholder="John Doe">
+        </div>
+        <div class="fullname col-lg-6 col-md-12">
+            <label for="PH">Cake Size *</label><br>
+            <input type="number" id="name" placeholder="+9184-946565">
+        </div>
+      </div>
+      <div class="row">
+        <div class="fullname col-lg-6 col-md-12">
+            <label for="name">Occasion *</label><br>
+            <input type="text" id="name" placeholder="John Doe">
+        </div>
+        <div class="fullname col-lg-6 col-md-12">
+            <label for="PH">Delivery Date *</label><br>
+            <input type="number" id="name" placeholder="+9184-946565">
+        </div>
+      </div>
+      <div class="row"></div>
+   
+    </div></form>
+</div>
+
+
+
+
+    </div>
+   <script src="cake.js"></script>  
+</body>
+</html>
